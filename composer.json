@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/createsubtreenotificationruleevent",
+    "description": "Fork of http://projects.ez.no/createsubtreenotificationruleevent",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/createsubtreenotificationruleevent",
+    "authors": [
+        {
+            "name": "Opencontent",
+            "homepage": "https://github.com/Opencontent",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/createsubtreenotificationruleevent/issues",
+        "source": "https://github.com/se7enxweb/createsubtreenotificationruleevent"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "createsubtreenotificationruleevent",
+        "exponential-extension-name": "createsubtreenotificationruleevent",
+        "ezpublish-legacy-extension-name": "createsubtreenotificationruleevent"
+    }
+}
